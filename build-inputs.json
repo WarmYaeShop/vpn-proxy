@@ -1,0 +1,96 @@
+{
+  "original_sha256": "c9b68b8a57a0c186001baee171347b43348535e82356231802096f76bc8a6b5b",
+  "host_sources": [
+    "BridgeProtocol161.cs",
+    "BridgeHost161.cs",
+    "LoginObserver161.cs"
+  ],
+  "main_sources": [
+    "EpicUA.cs",
+    "Reliability.cs",
+    "CustomApps151.cs",
+    "Diagnostics151.cs",
+    "UI151.cs",
+    "Traffic156.cs",
+    "HotRouting151.cs",
+    "BridgeProtocol161.cs",
+    "GenshinLogin161.cs",
+    "BundledBridge162.cs",
+    "UpgradeSafety162.cs",
+    "SdkCapture163.cs",
+    "ConnectionJournal164.cs",
+    "VpnGroup.cs"
+  ],
+  "resources": [
+    {
+      "name": "vpnproxy-core.exe",
+      "label": "VPNProxy.Xray",
+      "offset": 146500,
+      "length": 34555392,
+      "sha256": "d5b558191cccb1e92a5772b68b8cab67717b26f634b0f15153215f65ae982a7e"
+    },
+    {
+      "name": "ProxyBridge_CLI.exe",
+      "label": "VPNProxy.LiveBridge",
+      "offset": 34701900,
+      "length": 28672,
+      "sha256": "e536173f5656d7e989ccd57f4cc47c44a09114c9055ac6915264ac611f26b188"
+    },
+    {
+      "name": "ProxyBridgeCore.dll",
+      "label": "VPNProxy.Bridge.ProxyBridgeCore.dll",
+      "offset": 34730580,
+      "length": 260520,
+      "sha256": "1996d5564a6c6f9b58a25e64781acbc07720cbac530e2706ce4a58f20ea18d14"
+    },
+    {
+      "name": "WinDivert.dll",
+      "label": "VPNProxy.Bridge.WinDivert.dll",
+      "offset": 34991108,
+      "length": 47616,
+      "sha256": "c1e060ee19444a259b2162f8af0f3fe8c4428a1c6f694dce20de194ac8d7d9a2"
+    },
+    {
+      "name": "WinDivert64.sys",
+      "label": "VPNProxy.Bridge.WinDivert64.sys",
+      "offset": 35038732,
+      "length": 94144,
+      "sha256": "8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2"
+    },
+    {
+      "name": "ProxyBridge-LICENSE.txt",
+      "label": "VPNProxy.Bridge.ProxyBridge-LICENSE.txt",
+      "offset": 35132884,
+      "length": 1082,
+      "sha256": "525ad01340fd97de6bef499c80f730aed28042d5387b2460f6626184ccb688cb"
+    },
+    {
+      "name": "WinDivert-LICENSE.txt",
+      "label": "VPNProxy.Bridge.WinDivert-LICENSE.txt",
+      "offset": 35133972,
+      "length": 61349,
+      "sha256": "14a0cb5214d536e4fdae6aa3f5696f981eeda106cd026e9794bba489ee79d628"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "label": "VPNProxy.Bridge.THIRD-PARTY-NOTICES.txt",
+      "offset": 35195332,
+      "length": 2751,
+      "sha256": "42758c67c007b3b9df3b13f3c82eaaa04abd20eebcfe16d5f448df95f76c56a6"
+    },
+    {
+      "name": "WinDivert-2.2.2-source.zip",
+      "label": "VPNProxy.Bridge.WinDivert-2.2.2-source.zip",
+      "offset": 35198092,
+      "length": 203965,
+      "sha256": "25054821d47ec0ef2227c79f3d6688a3a11d6a128d8f103710d1022e92ea1054"
+    },
+    {
+      "name": "Xray-LICENSE.txt",
+      "label": "VPNProxy.Bridge.Xray-LICENSE.txt",
+      "offset": 35402068,
+      "length": 16725,
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+    }
+  ]
+}
